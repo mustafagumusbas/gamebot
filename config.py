@@ -1,0 +1,2 @@
+TOKEN = ""
+DATABASE = "game.db"
